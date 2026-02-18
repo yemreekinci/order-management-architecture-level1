@@ -12,10 +12,10 @@ Bu proje, ASP.NET Core kullanılarak geliştirilmiş Layered Monolithic bir Web 
 
 ### Mimari
 
-- Single-project (Monolith)
-- Folder-based layer separation
-- Controller → Service → Repository akışı
-- Domain modeli ve veritabanı modeli aynıdır
+- Tek proje yapısı (Monolitik mimari)
+- Klasör bazlı katman ayrımı
+- Controller → Service → Repository katman akışı
+- Domain modeli ile veritabanı modeli aynıdır
 
 ### Özellikler
 
