@@ -1,0 +1,16 @@
+# Normalize line endings
+* text=auto
+
+# C# files
+*.cs linguist-language=C#
+*.cs diff=csharp
+
+# Solution files
+*.sln merge=union
+
+# Ignore generated folders from language stats
+bin/** linguist-generated=true
+obj/** linguist-generated=true
+
+# Ignore IDE folders from language stats
+.vs/** linguist-generated=true
